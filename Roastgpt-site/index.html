@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoastGPT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="greetUser()">
+  <div class="chat-container">
+    <div class="header">
+      <span>RoastGPT 🔥</span>
+      <div>
+        <button class="theme-toggle" onclick="toggleTheme()">🌗</button>
+        <button class="payment-button" onclick="showPaymentPopup()">💳 Upgrade to Premium</button>
+        <img src="chatbot avatar" alt="Roaster Avatar">
+      </div>
+    </div>
+    <div class="messages" id="messages"></div>
+    <div class="input-container">
+      <input type="text" id="user-input" placeholder="Type your message..." />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
